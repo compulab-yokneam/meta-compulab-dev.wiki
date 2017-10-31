@@ -1,4 +1,4 @@
-# meta-compulab
+# meta-compulab-dev 
 
 is a set of recipes and configuration files for `Yocto Build Environmet` that allows to create 
 `CompuLab Yocto Images` with the latest 4.9.11 NXP Kernel
