@@ -14,7 +14,7 @@ is a set of recipes and configuration files for `Yocto Build Environmet` that al
 ## Prepare BSP Environment
 ### Select the required NXP branch: `imx-morty`
 <pre>
-$: export IMX_BRANCH=imx-4.1-krogoth
+$: export IMX_BRANCH=imx-morty
 </pre>
 
 ### Download the NXP BSP source:
